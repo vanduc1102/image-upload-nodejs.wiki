@@ -12,7 +12,7 @@ Languages : NodeJS
 1. Uploaded image will be stored as base64 of image to database (simulated by text file)
 2. Uploaded image will stored as  image in file system
 
-## get image from server
+## Get image from server
 
 1. Create RESTful service to return image.
 

@@ -3,6 +3,9 @@ Welcome to the image-upload-nodejs wiki!
 # Font end
 
 Languages : AngularJS, HTML, CSS ...
+The GUI have two list
+1. List of image for preview (horizontal).
+2. List of image from server (horizontal).
 
 # Back end
 
@@ -15,4 +18,3 @@ Languages : NodeJS
 ## Get image from server
 
 1. Create RESTful service to return image.
-

@@ -2,8 +2,10 @@ Welcome to the image-upload-nodejs wiki!
 
 # Font end
 
-Languages : AngularJS, HTML, CSS ...
-The GUI have two list
+Languages : AngularJS, HTML, CSS ... 
+
+The GUI have two list 
+
 1. List of image for preview (horizontal).
 2. List of image from server (horizontal).
 
